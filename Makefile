@@ -42,5 +42,7 @@ make-pot:
 
 .PHONY: release
 release:
-	mkdir -p release
-	zip release/jcore-kuva-kohde.zip -r * -x@.zipexclude
+	rm -rf release
+	mkdir -p release/jcore-kuva-kohde
+	rsync -a --exclude=.distignore --exclude-from=.distignore ./ release/jcore-kuva-kohde/
+	cd release && zip -qr jcore-kuva-kohde.zip jcore-kuva-kohde
