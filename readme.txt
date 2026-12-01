@@ -4,7 +4,7 @@ Tags: focal point, images, featured image, cover, block editor
 Requires at least: 6.7
 Tested up to: 7.0
 Requires PHP: 8.2
-Stable tag: 1.2.15
+Stable tag: 1.2.16
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,10 @@ Yes. The Post Featured Image block and the Cover block have a "Use focal point" 
 The Cover block only uses the post focal point when it is set to use the featured image and has no focal point of its own. If you picked a focal point in the block, that one wins.
 
 == Changelog ==
+
+= 1.2.16 (2026-12-01) =
+
+* Fix: release - package the plugin inside its own folder
 
 = 1.2.15 (2026-11-02) =
 
